@@ -1,0 +1,36 @@
+intereses.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intereses y Mascotas - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>MIS INTERESES Y PASATIEMPOS</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <b>Intereses y Mascotas</b> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Pasión por el Mundo de los Motores</h3>
+    <p>Desde que era una niña pequeña desarrollé un gran gusto y fascinación por los carros y las motocicletas. Esto se debió en gran parte a que mi papá me llevaba frecuentemente con él a diversos eventos de exhibición automotriz, donde podía observar de cerca los distintos modelos y entender más sobre su mecánica. Con el paso de los años, ese interés se consolidó como una de mis mayores pasiones actuales.</p>
+
+    <h3>Mi Querida Perrita Daffy</h3>
+    <p>No todo en la vida ha sido fácil; también me ha tocado afrontar pérdidas sentimentales complejas. Una de las más difíciles fue la partida de mi perrita <b>Daffy</b>, una chihuahua que me acompañó fielmente durante muchos años de mi crecimiento. Para mí ella no era considerada simplemente un animal de compañía, sino una verdadera amiga y compañera de vida. Su pérdida me dolió profundamente, pero la llevo siempre en mi mente con mucho amor.</p>
+
+    <hr>
+    <a href="universidad.html">Ir a la siguiente etapa: Universidad >></a>
+</body>
+</html>

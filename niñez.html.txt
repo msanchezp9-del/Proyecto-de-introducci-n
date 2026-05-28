@@ -1,0 +1,38 @@
+niñez.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Niñez - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>MI NIÑEZ</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <b>Mi Niñez</b> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>La Llegada de mi Hermana</h3>
+    <p>Cuando tenía 9 años, recibí una noticia que me llenó de mucha emoción: mis padres me dijeron que tendría una hermana. Para mí fue una gran alegría porque siempre había querido tener a alguien con quien compartir, jugar y crecer.</p>
+    
+    <p>Meses después nació mi hermana <b>Giselle</b>, y desde ese momento mi vida cambió mucho. Aprendí lo que significa compartir la atención de los padres y también a cuidar y proteger a alguien más pequeño que yo.</p>
+
+    <h3>Mis Primeros Pasos en el Estudio</h3>
+    <p>Cuando tenía entre 5 y 6 años, comencé mi etapa escolar formal. Desde muy pequeña traté de ser una niña muy responsable con mis estudios. Me gustaba aprender cosas nuevas y siempre intentaba cumplir con mis tareas y actividades escolares de manera puntual.</p>
+
+    <hr>
+    <a href="primaria.html">Ir a la siguiente etapa: Educación Primaria >></a>
+</body>
+</html>

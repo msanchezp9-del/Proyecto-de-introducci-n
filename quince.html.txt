@@ -1,0 +1,35 @@
+quince.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mis Quince Años - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>MI FIESTA DE QUINCE AÑOS</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <b>Mis Quince Años</b> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Una Celebración Especial</h3>
+    <p>Poco después de mi gran viaje a Honduras con la banda musical, viví otro acontecimiento sumamente importante y emotivo en mi entorno familiar: mi celebración de 15 años. Fue un día muy especial porque tuve la dicha de festejarlo y compartirlo junto a mis padres, mi hermana, familiares y mis amigos más cercanos de la época.</p>
+    
+    <p>Fue una noche llena de alegría, bailes, emociones muy bonitas y recuerdos inolvidables que siempre guardaré con mucho aprecio. Para mí significó el inicio formal de una nueva etapa de crecimiento personal, donde empecé a desarrollar mayor madurez y metas individuales claras.</p>
+
+    <hr>
+    <a href="intereses.html">Ir a la siguiente etapa: Intereses y Mascotas >></a>
+</body>
+</html>

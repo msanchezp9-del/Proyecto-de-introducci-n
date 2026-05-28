@@ -1,0 +1,38 @@
+historia.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Historia Familiar - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>HISTORIA FAMILIAR</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <b>Historia Familiar</b> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Mis Raíces y los Primeros Momentos</h3>
+    <p>Mi nacimiento fue un momento muy difícil para mi familia, ya que tanto mi mamá como yo tuvimos serias complicaciones de salud. Los médicos dijeron que era necesario realizar ciertos procedimientos para poder salvarnos, pero estos requerían una gran cantidad de dinero que en ese momento mis padres no tenían.</p>
+    
+    <p>Fue una situación muy preocupante para todos, pero gracias a la ayuda del padrastro de mi mamá, quien decidió apoyarnos económicamente, se pudo realizar todo lo necesario y finalmente logramos salir adelante las dos de manera exitosa.</p>
+
+    <h3>Estabilidad Familiar</h3>
+    <p>Después de ese momento tan complicado, poco a poco nuestra vida comenzó a estabilizarse. Cuando tenía aproximadamente 8 meses de edad, mi papá consiguió un empleo estable. Este trabajo ayudó mucho a mejorar nuestra situación económica y permitió que nuestra familia pudiera tener más tranquilidad. Aunque no siempre fue fácil, mis padres siempre hicieron todo lo posible para que nunca me faltara lo necesario.</p>
+
+    <hr>
+    <a href="ninez.html">Ir a la siguiente etapa: Mi Niñez >></a>
+</body>
+</html>

@@ -1,0 +1,41 @@
+basicos.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Educación Básica - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>EDUCACIÓN BÁSICA</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <b>Educación Básica</b> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Una Nueva Etapa Presencial</h3>
+    <p>Cuando entré al ciclo de básicos, comenzó una etapa totalmente nueva en mi vida. Al principio fue complicado debido a que todavía existían algunas restricciones por la pandemia, pero poco a poco las condiciones sanitarias fueron mejorando en el país. Cuando por fin volvieron las clases presenciales, pude conocer mejor a mis compañeros y adaptarme al ambiente del colegio.</p>
+
+    <h3>Descubriendo mis Habilidades</h3>
+    <p>Durante esos años escolares también descubrí aspectos muy importantes sobre mi personalidad y mis capacidades:</p>
+    <ol>
+        <li>Me di cuenta de que tengo bastante facilidad para aprender rápido temas de carácter técnico.</li>
+        <li>Entendí que cuando realmente quiero lograr un objetivo, me esfuerzo al máximo hasta conseguirlo.</li>
+        <li>Comprendí que soy una persona perseverante que no se rinde ante los obstáculos académicos.</li>
+    </ol>
+
+    <hr>
+    <a href="banda.html">Ir a la siguiente etapa: La Banda Búhos >></a>
+</body>
+</html>

@@ -1,0 +1,60 @@
+metas.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Metas - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>MIS METAS Y RECOMENDACIONES</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <b>Metas y Recomendaciones</b>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Tabla Organizacional de Metas</h3>
+    <p>Para proyectar mi futuro de forma estructurada, he diseñado la siguiente tabla con mis objetivos a corto y largo plazo:</p>
+    <table border="1" cellpadding="6" cellspacing="0">
+        <tr>
+            <th>Área de Desarrollo</th>
+            <th>Descripción de Objetivos</th>
+        </tr>
+        <tr>
+            <td>Ámbito Académico</td>
+            <td>Cerrar mis cursos satisfactoriamente y graduarme como Ingeniera en Sistemas.</td>
+        </tr>
+        <tr>
+            <td>Ámbito Profesional</td>
+            <td>Convertirme en una programadora y analista capacitada para resolver problemas reales.</td>
+        </tr>
+        <tr>
+            <td>Ámbito Personal</td>
+            <td>Apoyar económicamente a mis padres, cuidar de mi hermana y crecer en valores humanos.</td>
+        </tr>
+    </table>
+
+    <h3>Sitios Académicos Recomendados</h3>
+    <p>Como estudiante de primer año de ingeniería, recomiendo visitar estas plataformas para reforzar fundamentos tecnológicos:</p>
+    <ul>
+        <li><a href="https://www.w3schools.com" target="_blank">W3Schools - Tutoriales Oficiales de HTML Básico</a></li>
+        <li><a href="https://github.com" target="_blank">GitHub - Repositorios de Código Fuente</a></li>
+    </ul>
+
+    <hr>
+    <center>
+        <p><b>Proyecto Final de Introducción a los Sistemas de Cómputo - Ciclo Primero 2026</b></p>
+    </center>
+</body>
+</html>

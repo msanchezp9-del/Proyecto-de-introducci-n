@@ -1,0 +1,45 @@
+index.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Autobiografia - Marllory Sanchez</title>
+</head>
+<body>
+    <center>
+        <h1>BIENVENIDOS A MI SITIO WEB PERSONAL</h1>
+        <h2>Autobiografía de Marllory Alessandra Sánchez Palacios</h2>
+        <hr>
+        <p><b>Menú de Navegación del Sitio:</b></p>
+        <p>
+            <b>Inicio</b> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Presentación</h3>
+    <p>Hola, mi nombre es Marllory Alessandra Sánchez Palacios. Nací el 5 de abril de 2008 en la ciudad de Guatemala. Actualmente soy estudiante universitaria y este sitio web fue creado con el propósito de compartir mi historia de vida, mis logros académicos, mis pasiones y mis metas futuras para el curso de Introducción a los Sistemas de Cómputo.</p>
+
+    <h3>Estructura del Sitio Web</h3>
+    <p>En este sitio podrás navegar a través de 10 páginas interconectadas que detallan diferentes etapas de mi vida:</p>
+    <ul>
+        <li>Información familiar y mis primeros años de vida.</li>
+        <li>Mi trayectoria educativa completa desde la primaria hasta la universidad.</li>
+        <li>Mis pasatiempos, la música y mi fascinación por los motores.</li>
+    </ul>
+
+    <hr>
+    <center>
+        <p><i>"Cada experiencia que he vivido, tanto las buenas como las difíciles, ha contribuido a formar la persona que soy hoy."</i></p>
+    </center>
+</body>
+</html>

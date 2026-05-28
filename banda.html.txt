@@ -1,0 +1,39 @@
+banda.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>La Banda Búhos - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>LA BANDA MUSICAL BÚHOS</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <b>La Banda Búhos</b> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Mi Ingreso a la Música</h3>
+    <p>En el colegio escuché hablar sobre la <b>Banda Búhos</b>, un grupo musical escolar destacado que realizaba presentaciones en diferentes actividades. Cuando abrieron las convocatorias decidí audicionar porque me llamaba mucho la atención aprender música y formar parte de un proyecto diferente. Afortunadamente logré ingresar y mi rutina se llenó de ensayos y prácticas constantes.</p>
+
+    <h3>La Trompeta</h3>
+    <p>Durante mi estancia en la banda aprendí sobre instrumentos de viento y percusión. Después de probar y practicar con varios de ellos, decidí elegir formalmente la <b>trompeta</b>, siendo el instrumento musical con el que mejor me identifiqué y el que más me apasionó ejecutar.</p>
+
+    <h3>Viajes y Experiencias Internacionales</h3>
+    <p>Gracias a la banda viví experiencias maravillosas. Nos presentábamos en lugares muy bonitos como el IRTRA. Tiempo después surgió una oportunidad grandiosa: viajar fuera de Guatemala con la banda para participar en una competencia en <b>Honduras</b>. Convivimos como equipo, superamos los nervios y aprendimos a apoyarnos mutuamente en el escenario.</p>
+
+    <hr>
+    <a href="quince.html">Ir a la siguiente etapa: Mis Quince Años >></a>
+</body>
+</html>

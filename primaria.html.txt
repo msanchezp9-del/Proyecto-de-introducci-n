@@ -1,0 +1,39 @@
+primaria.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Educación Primaria - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>EDUCACIÓN PRIMARIA</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <b>Educación Primaria</b> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <a href="universidad.html">Universidad</a> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>El Apoyo de mi Abuela</h3>
+    <p>Durante mis años de primaria, mis padres trabajaban mucho para poder mantener a la familia, por lo que mi abuela tuvo un papel muy importante en nuestra vida diaria. Ella nos cuidaba, nos enseñaba valores y siempre estaba al pendiente de nosotras. Gracias a ella aprendí muchas cosas importantes sobre la familia, el respeto y la responsabilidad.</p>
+
+    <h3>Mudanzas y Adaptación</h3>
+    <p>A lo largo de mi etapa de primaria logré aprobar mis grados sin perder materias. Sin embargo, cuando llegué a sexto grado, mi vida cambió un poco porque tuve que mudarme por motivos personales. Esto fue difícil para mí porque tuve que dejar atrás a mis amigos y adaptarme a un nuevo entorno. En ese tiempo cambié de escuela: primero estudiaba en una escuela pública, luego ingresé a un colegio privado, y posteriormente tuve que cambiar nuevamente debido a otra mudanza.</p>
+
+    <h3>Graduación en Pandemia</h3>
+    <p>Terminé mi etapa de primaria durante la pandemia, lo cual fue una experiencia completamente diferente. Las clases virtuales eran todo un reto, ya que resultaba más difícil concentrarse en casa. Además, no pude tener una graduación presencial de primaria, lo cual fue algo triste porque era un momento que esperaba con mucha ilusión junto a mis compañeros.</p>
+
+    <hr>
+    <a href="basicos.html">Ir a la siguiente etapa: Educación Básica >></a>
+</body>
+</html>

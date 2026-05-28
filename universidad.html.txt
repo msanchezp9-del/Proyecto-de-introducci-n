@@ -1,0 +1,36 @@
+universidad.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Universidad - Marllory Sánchez</title>
+</head>
+<body>
+    <center>
+        <h1>MI FORMACIÓN ACADÉMICA SUPERIOR</h1>
+        <hr>
+        <p>
+            <a href="index.html">Inicio</a> | 
+            <a href="historia.html">Historia Familiar</a> | 
+            <a href="ninez.html">Mi Niñez</a> | 
+            <a href="primaria.html">Educación Primaria</a> | 
+            <a href="basicos.html">Educación Básica</a> | 
+            <a href="banda.html">La Banda Búhos</a> | 
+            <a href="quince.html">Mis Quince Años</a> | 
+            <a href="intereses.html">Intereses y Mascotas</a> | 
+            <b>Universidad</b> | 
+            <a href="metas.html">Metas y Recomendaciones</a>
+        </p>
+    </center>
+    <hr>
+
+    <h3>Culminación del Diversificado</h3>
+    <p>A base de mucha dedicación constante, largas jornadas de estudio y esfuerzo familiar, logré graduarme con éxito de la carrera técnica de <b>Bachillerato en Computación</b>. Esta etapa estudiantil representó la culminación de un ciclo importante de sacrificios y se convirtió en la base fundamental que definió mi total interés por el área informática y de sistemas.</p>
+
+    <h3>Ingeniería en Sistemas de Información</h3>
+    <p>Actualmente, decidí dar el siguiente paso en mi preparación profesional. Ingresé formalmente a la universidad para cursar la carrera de <b>Ingeniería en Sistemas de Información</b>. Elegí este camino profesional porque me apasiona profundamente la tecnología informática, entender las estructuras de los sistemas de cómputo y crear soluciones lógicas a través del desarrollo de software.</p>
+
+    <hr>
+    <a href="metas.html">Ir a la última página: Metas y Recomendaciones >></a>
+</body>
+</html>
